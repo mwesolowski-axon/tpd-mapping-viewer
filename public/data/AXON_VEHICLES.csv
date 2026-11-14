@@ -1,0 +1,36 @@
+Snowflake Column,Snowflake Example Data,V1 Schema/View,V1 Column,V2 Schema/View,V2 Column,Notes
+EXTERNALID,61598071-0bc9-4184-a63e-b3fdbd652c8c,axon.Vehicles,ExternalId,Records.IncidentReport_EntVehicle,Id,
+INCIDENTNUMBER,P2403110132,axon.Vehicles,IncidentNumber,Records.EntIncident,IncidentFriendlyId,
+REPORTNUMBER,P2403110132-1,axon.Vehicles,ReportNumber,Records.IncidentReport_EntVehicle,ReportFriendlyId,
+VEHICLENUMBER,VEH2400007437,axon.Vehicles,VehicleNumber,Records.IncidentReport_EntVehicle,VehicleFriendlyId,
+TYPE,AUTOMOBILES,axon.Vehicles,Type,Records.IncidentReport_EntVehicle,AxonType,
+YEAR,2013,axon.Vehicles,Year,Records.IncidentReport_EntVehicle,AxonYear,
+LICENSEPLATEPLACEMENT,REAR,axon.Vehicles,LicensePlatePlacement,Records.IncidentReport_EntVehicle,AxonLicensePlatePlacement,
+LICENSEPLATEMONTH,10,axon.Vehicles,LicensePlateMonth,Records.IncidentReport_EntVehicle,AxonLicensePlateMonth,
+LICENSEPLATEYEAR,2024,axon.Vehicles,LicensePlateYear,Records.IncidentReport_EntVehicle,AxonLicensePlateYear,
+VIN,1GNSCDF03DS126121,axon.Vehicles,Vin,Records.IncidentReport_EntVehicle,AxonVin,
+STYLE,CARRY_ALL_RUGGED_TRAILER,axon.Vehicles,Style,Records.IncidentReport_EntVehicle,AxonStyle,
+MONETARYVALUECENTS,1100000,axon.Vehicles,MonetaryValueCents,Records.IncidentReport_EntVehicle,AxonMonetaryValueCents,
+GENERALDESCRIPTION,"VEHICLE RECOVERED, BOTH PLATE AND VEHICLE BURNT. PLATE WAS UNABLE TO BE VERIFIED DUE TO IT BEING",axon.Vehicles,GeneralDescription,Records.IncidentReport_EntVehicle,AxonGeneralDescription,
+MAKE,CHEVROLET,axon.Vehicles,Make,Records.IncidentReport_EntVehicle,AxonMake,
+MODEL,TAHOE,axon.Vehicles,Model,Records.IncidentReport_EntVehicle,AxonModel,
+COLOR,BLACK,axon.Vehicles,Color,Records.IncidentReport_EntVehicle,AxonColor,
+SECONDARYCOLOR,WHITE,axon.Vehicles,SecondaryColor,Records.IncidentReport_EntVehicle,AxonSecondaryColor,
+LICENSEPLATENUMBER,AAA111,axon.Vehicles,LicensePlateNumber,Records.IncidentReport_EntVehicle,AxonLicensePlateNumber,
+LICENSEPLATESTATE,AZ,axon.Vehicles,LicensePlateState,Records.IncidentReport_EntVehicle,AxonLicensePlateState,
+LICENSEPLATETYPE,PC,axon.Vehicles,LicensePlateType,Records.IncidentReport_EntVehicle,AxonLicensePlateType,
+INSURANCENUMBER,987654321,axon.Vehicles,InsuranceNumber,Records.IncidentReport_EntVehicle,AxonInsuranceNumber,
+INSURANCEPROVIDER,PROGRESSIVE,axon.Vehicles,InsuranceProvider,Records.IncidentReport_EntVehicle,AxonInsuranceProvider,
+RECOVEREDVALUECENTS,1100000,axon.Vehicles,RecoveredValueCents,Records.IncidentReport_EntVehicle,AxonRecoveredValueCents,
+VEHICLERAWDATA,"{""axon"":{""color"":""BLACK"",""generalDescription"":""VEHICLE RECOVERED, BOTH PLATE AND VEHICLE BURNT. PLATE WAS UNABLE TO BE VERIFIED DUE TO IT BEING "",""licensePlateMonth"":""10"",""licensePlatePlacement"":""REAR"",""licensePlateYear"":2024,""make"":""CHEVROLET"",""model"":""TAHOE"",""monetaryValueCents"":1100000,""recoveredValueCents"":1100000,""style"":""CARRY_ALL_RUGGED_TRAILER"",""type"":""AUTOMOBILES"",""vin"":""1GNSCDF03DS126121"",""year"":2013},""id"":""61598071-0bc9-4184-a63e-b3fdbd652c8c"",""friendlyId"":""VEH2400007437""}",axon.Vehicles,VehicleRawData,,,Raw form json data is not exposed in V2
+REPORTCREATEDAT_INDEXED_UTC,2024-03-11 21:42:44,axon.Vehicles,ReportCreatedAt_Indexed_Utc,Records.IncidentReport_EntVehicle,CreatedAt,
+REPORTUPDATEDAT_INDEXED_UTC,2026-08-06 16:22:42,axon.Vehicles,ReportUpdatedAt_Indexed_Utc,Records.IncidentReport_EntVehicle,UpdatedAt,
+FILE_NAMES,axon.Vehicles/part-00002-de6d28cc-088a-492d-81a6-12d1f21d0cb1-c000.snappy.parquet,,,,,Snowflake Specific
+FILE_ROW_NUMBER,38313,,,,,Snowflake Specific
+FILE_LAST_MODIFIED,2026-08-17 11:37:40,,,,,Snowflake Specific
+OP,,,,,,Snowflake Specific
+ETL_LOAD_ID,,,,,,Snowflake Specific
+ETL_LOADED_AT,,,,,,Snowflake Specific
+ETL_PREVIOUS_WATERMARK,,,,,,Snowflake Specific
+ETL_EFFECTIVE_START_WATERMARK,,,,,,Snowflake Specific
+ETL_CURRENT_WATERMARK,,,,,,Snowflake Specific

@@ -1,0 +1,10 @@
+Snowflake Column,Snowflake Example Data,V1 Schema/View,V1 Column,V2 Schema/View,V2 Column,Notes
+REPORTID,c9338bf7-9e99-447b-baa0-daf9e7782a5c,axon.WeaponsUsed_TucsonPdAz,ReportId,Records.IncidentReport_AxonOffenses_HowWasTheWeaponUsed,ReportId,
+REPORTNUMBER,P2502230066-1,axon.WeaponsUsed_TucsonPdAz,ReportNumber,Records.IncidentReport_AxonOffenses_HowWasTheWeaponUsed,ReportFriendlyId,
+INCIDENTNUMBER,P2502230066,axon.WeaponsUsed_TucsonPdAz,IncidentNumber,Records.EntIncident,IncidentFriendlyId,
+INCIDENTID,dc3935b7-1ef9-45bc-b028-ebe9fd0f5c5c,axon.WeaponsUsed_TucsonPdAz,IncidentId,Records.EntIncident,Id,
+WEAPONUSES,FIRED,axon.WeaponsUsed_TucsonPdAz,WeaponUses,Records.IncidentReport_AxonOffenses_HowWasTheWeaponUsed,Key,
+FILE_NAMES,tucsonpdaxondatastore_axon_weaponsused_tucsonpdaz/part-00021-1b43d566-51bd-4ce9-8738-f7e938d9c615-c000.snappy.parquet,,,,,Snowflake Specific
+FILE_ROW_NUMBER,39,,,,,Snowflake Specific
+FILE_LAST_MODIFIED,2025-03-21 0:24:14,,,,,Snowflake Specific
+OP,,,,,,Snowflake Specific

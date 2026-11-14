@@ -1,0 +1,21 @@
+Snowflake Column,Snowflake Example Data,V1 Schema/View,V1 Column,V2 Schema/View,V2 Column,Notes
+VEHICLESTATUS,STOLEN_ETC,axon.VehicleToOffense,VehicleStatus,Records.IncidentReport_RelVehicleToOffense,AxonVehicleStatus,
+DATERECOVERED,,axon.VehicleToOffense,DateRecovered,Records.IncidentReport_RelVehicleToOffense,AxonDateRecovered,
+VEHICLETOOFFENSERAWDATA,"{""axon"":{""involvement"":""STOLEN"",""vehicleStatus"":""STOLEN_ETC""},""custom"":{""officerOwned"":""YES"",""twxNotifiedVeh"":""YES""},""from"":""61598071-0bc9-4184-a63e-b3fdbd652c8c"",""id"":""e74c07e5-8b78-47b3-b828-23ed5dd0d5a8"",""to"":""7fcd0349-f3eb-4264-9aed-5ec7c75c84da""}",axon.VehicleToOffense,VehicleToOffenseRawData,,,Raw form json data is not exposed in V2
+REPORTCREATEDAT_INDEXED_UTC,2024-03-11 21:42:44,axon.VehicleToOffense,ReportCreatedAt_Indexed_Utc,Records.IncidentReport_RelVehicleToOffense,CreatedAt,
+REPORTUPDATEDAT_INDEXED_UTC,2026-08-06 16:22:42,axon.VehicleToOffense,ReportUpdatedAt_Indexed_Utc,Records.IncidentReport_RelVehicleToOffense,UpdatedAt,
+FROMEXTERNALID,61598071-0bc9-4184-a63e-b3fdbd652c8c,axon.VehicleToOffense,FromExternalId,Records.IncidentReport_RelVehicleToOffense,IncidentReport_FromEntVehicleId,
+TOEXTERNALID,7fcd0349-f3eb-4264-9aed-5ec7c75c84da,axon.VehicleToOffense,ToExternalId,Records.IncidentReport_RelVehicleToOffense,IncidentReport_ToEntOffenseId,
+INVOLVEMENT,STOLEN,axon.VehicleToOffense,Involvement,Records.IncidentReport_RelVehicleToOffense,AxonInvolvement,
+EXTERNALID,e74c07e5-8b78-47b3-b828-23ed5dd0d5a8,axon.VehicleToOffense,ExternalId,Records.IncidentReport_RelVehicleToOffense,Id,
+INCIDENTNUMBER,P2403110132,axon.VehicleToOffense,IncidentNumber,Records.EntIncident,IncidentFriendlyId,
+REPORTNUMBER,P2403110132-1,axon.VehicleToOffense,ReportNumber,Records.IncidentReport_RelVehicleToOffense,ReportFriendlyId,
+FILE_NAMES,axon.VehicleToOffense/part-00003-bd6ac4ff-4ba5-4f2c-9794-d8c0bce14f12-c000.snappy.parquet,,,,,Snowflake Specific
+FILE_ROW_NUMBER,78968,,,,,Snowflake Specific
+FILE_LAST_MODIFIED,2026-08-20 9:09:41,,,,,Snowflake Specific
+OP,,,,,,Snowflake Specific
+ETL_LOAD_ID,,,,,,Snowflake Specific
+ETL_LOADED_AT,,,,,,Snowflake Specific
+ETL_PREVIOUS_WATERMARK,,,,,,Snowflake Specific
+ETL_EFFECTIVE_START_WATERMARK,,,,,,Snowflake Specific
+ETL_CURRENT_WATERMARK,,,,,,Snowflake Specific

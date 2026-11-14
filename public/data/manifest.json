@@ -234,6 +234,41 @@
       "id": "AXON_USERS",
       "name": "AXON_USERS",
       "file": "data/AXON_USERS.csv"
+    },
+    {
+      "id": "AXON_VEHICLEIMPOUND_TUCSONPDAZ",
+      "name": "AXON_VEHICLEIMPOUND_TUCSONPDAZ",
+      "file": "data/AXON_VEHICLEIMPOUND_TUCSONPDAZ.csv"
+    },
+    {
+      "id": "AXON_VEHICLERECOVERYDETAILS_TUCSONPDAZ",
+      "name": "AXON_VEHICLERECOVERYDETAILS_TUCSONPDAZ",
+      "file": "data/AXON_VEHICLERECOVERYDETAILS_TUCSONPDAZ.csv"
+    },
+    {
+      "id": "AXON_VEHICLES",
+      "name": "AXON_VEHICLES",
+      "file": "data/AXON_VEHICLES.csv"
+    },
+    {
+      "id": "AXON_VEHICLETOOFFENSE",
+      "name": "AXON_VEHICLETOOFFENSE",
+      "file": "data/AXON_VEHICLETOOFFENSE.csv"
+    },
+    {
+      "id": "AXON_WARRANTS",
+      "name": "AXON_WARRANTS",
+      "file": "data/AXON_WARRANTS.csv"
+    },
+    {
+      "id": "AXON_WARRANTSCHARGES",
+      "name": "AXON_WARRANTSCHARGES",
+      "file": "data/AXON_WARRANTSCHARGES.csv"
+    },
+    {
+      "id": "AXON_WEAPONSUSED_TUCSONPDAZ",
+      "name": "AXON_WEAPONSUSED_TUCSONPDAZ",
+      "file": "data/AXON_WEAPONSUSED_TUCSONPDAZ.csv"
     }
   ]
 }

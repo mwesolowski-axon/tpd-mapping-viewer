@@ -51,7 +51,7 @@ const AXON_REPORTS_REPORT_TYPE_BULLETS = [
     title: 'Custom ReportTypeName → V2 view:',
     items: [
       'ATF Crime Gun → Records.ATFCrimeGun',
-      'Cold Case Summary → Records.CaseSummary',
+      'Cold Case Summary → Records.ColdCaseSummary',
       'Court Disposition Report → Records.CourtDispositionReport',
       'Deflection → Records.Deflection',
       'Detectives Only - Closing Supplement → Records.DetectivesOnlyClosingSupplement',
@@ -68,6 +68,101 @@ const AXON_REPORTS_REPORT_TYPE_BULLETS = [
     ],
   },
 ]
+
+/**
+ * Form-specific Records.* child views — explicit lists from
+ * `V2 Data Dictionary - Views.csv` (workspace reference; not shipped in the app).
+ * Do not derive by string replace; suffix views exist only on some parent forms.
+ */
+const AXON_REPORT_FORM_ENT_USER_VIEWS = [
+  'Records.CourtDispositionReport_EntUser',
+  'Records.EntCallForService_EntUser',
+  'Records.Form4C_EntUser',
+  'Records.FounDropPropertyForm_EntUser',
+  'Records.GangMemberEval_EntUser',
+  'Records.IFAKReplacement_EntUser',
+  'Records.ImpoundReleaseForm_EntUser',
+  'Records.IncidentReport_EntUser',
+  'Records.LatestIncidentReport_EntUser',
+  'Records.LeadSheet_EntUser',
+  'Records.MotorVehicleFatalities_EntUser',
+  'Records.RecordsOnlyTWXForm_EntUser',
+  'Records.SpecialCircumstancesCanvass_EntUser',
+  'Records.TRACSCitation_EntUser',
+  'Records.TRACSCollision_EntUser',
+  'Records.Warrant_EntUser',
+  'Records.WarrantSupplement_EntUser',
+]
+
+const AXON_REPORT_FORM_AXON_VEHICLES_VIEWS = [
+  'Records.FieldInterview_AxonVehicles',
+  'Records.IncidentReport_AxonVehicles',
+  'Records.LatestIncidentReport_AxonVehicles',
+]
+
+const AXON_REPORT_FORM_ENT_VEHICLE_VIEWS = [
+  'Records.CourtDispositionReport_EntVehicle',
+  'Records.FieldInterview_EntVehicle',
+  'Records.Form4C_EntVehicle',
+  'Records.GangMemberEval_EntVehicle',
+  'Records.ImpoundReleaseForm_EntVehicle',
+  'Records.IncidentReport_EntVehicle',
+  'Records.LatestIncidentReport_EntVehicle',
+  'Records.LeadSheet_EntVehicle',
+  'Records.RecordsOnlyTWXForm_EntVehicle',
+  'Records.RunawayJuvenile_EntVehicle',
+  'Records.SocialMedia_EntVehicle',
+  'Records.SpecialCircumstancesCanvass_EntVehicle',
+  'Records.TRACSCitation_EntVehicle',
+  'Records.TRACSCollision_EntVehicle',
+  'Records.WarrantSupplement_EntVehicle',
+]
+
+const AXON_REPORT_FORM_REL_VEHICLE_TO_OFFENSE_VIEWS = [
+  'Records.IncidentReport_RelVehicleToOffense',
+  'Records.LatestIncidentReport_RelVehicleToOffense',
+  'Records.LeadSheet_RelVehicleToOffense',
+  'Records.SpecialCircumstancesCanvass_RelVehicleToOffense',
+  'Records.TRACSCitation_RelVehicleToOffense',
+  'Records.TRACSCollision_RelVehicleToOffense',
+]
+
+/** Parent forms with Records.*_AxonOffenses (weapon-use rows hang off this subtree). */
+const AXON_REPORT_FORM_AXON_OFFENSES_HOWWASTHEWEAPONUSED_VIEWS = [
+  'Records.IncidentReport_AxonOffenses_HowWasTheWeaponUsed',
+  'Records.LatestIncidentReport_AxonOffenses_HowWasTheWeaponUsed',
+]
+
+/** Shared sidebar tail for axon.Vehicles → form-specific *_EntVehicle mappings. */
+const AXON_REPORT_ENT_VEHICLE_SIDEBAR = {
+  bulletSections: [
+    {
+      title: 'Examples of Records.*_EntVehicle views (by report form):',
+      items: AXON_REPORT_FORM_ENT_VEHICLE_VIEWS,
+    },
+  ],
+  incidentFromReport: true,
+  columnNoteOverrides: {
+    INCIDENTNUMBER: 'See sidebar →',
+    REPORTNUMBER: 'See sidebar →',
+  },
+}
+
+/** Shared sidebar tail for Tucson / report-scoped *_AxonVehicles mappings. */
+const AXON_REPORT_AXON_VEHICLES_SIDEBAR = {
+  bulletSections: [
+    {
+      title: 'Examples of Records.*_AxonVehicles views (by report form):',
+      items: AXON_REPORT_FORM_AXON_VEHICLES_VIEWS,
+    },
+  ],
+  incidentFromReport: true,
+  columnNoteOverrides: {
+    INCIDENTNUMBER: 'See sidebar →',
+    INCIDENTID: 'See sidebar →',
+    REPORTNUMBER: 'See sidebar →',
+  },
+}
 
 export const TABLE_INFO = {
   AXON_ARRESTS: {
@@ -549,25 +644,109 @@ WHERE ei.IncidentFriendlyId = '<Incident Number>';`,
     bulletSections: [
       {
         title: 'Examples of Records.*_EntUser views (by report form):',
+        items: AXON_REPORT_FORM_ENT_USER_VIEWS,
+      },
+    ],
+    incidentFromReport: true,
+    columnNoteOverrides: {
+      INCIDENTNUMBER: 'See sidebar →',
+      REPORTNUMBER: 'See sidebar →',
+    },
+  },
+  AXON_VEHICLEIMPOUND_TUCSONPDAZ: {
+    title: 'Vehicle impound (Tucson) on report AxonVehicles',
+    summary:
+      'V1 axon.VehicleImpound_TucsonPdAz is a Tucson PD view for impound-related vehicle fields on a report revision. This CSV targets Records.IncidentReport_AxonVehicles because the sample row is an incident report. In V2, Records.*_AxonVehicles exists only on the report forms listed below (not every custom form). Pick the matching view for Vehicle, impound fields, and report-scoped keys.',
+    ...AXON_REPORT_AXON_VEHICLES_SIDEBAR,
+  },
+  AXON_VEHICLERECOVERYDETAILS_TUCSONPDAZ: {
+    title: 'Vehicle recovery (Tucson) on report AxonVehicles',
+    summary:
+      'V1 axon.VehicleRecoveryDetails_TucsonPdAz is a Tucson PD view for recovery-related vehicle fields on a report revision. This CSV targets Records.IncidentReport_AxonVehicles because the sample row is an incident report. In V2, Records.*_AxonVehicles exists only on the report forms listed below. Pick the matching view for Vehicle, RecoveryDetails* fields, and report-scoped keys.',
+    ...AXON_REPORT_AXON_VEHICLES_SIDEBAR,
+  },
+  AXON_VEHICLES: {
+    title: 'Vehicles on report documents',
+    summary:
+      'V1 axon.Vehicles is one Snowflake view for vehicle identity and descriptive fields on any report revision. In V2 those columns live on a form-specific *_EntVehicle view — only on the parent forms listed below (not every Records.* document has EntVehicle). Use ReportType / ReportTypeName routing as AXON_REPORTS to pick the document, then the matching *_EntVehicle for VIN, plate, make/model, and report-scoped keys. Impound/recovery fields may use *_AxonVehicles where that view exists (see AXON_VEHICLEIMPOUND / VEHICLERECOVERY sidebars).',
+    ...AXON_REPORT_ENT_VEHICLE_SIDEBAR,
+  },
+  AXON_WEAPONSUSED_TUCSONPDAZ: {
+    title: 'How weapon was used (Tucson) on a report',
+    summary:
+      'V1 axon.WeaponsUsed_TucsonPdAz is a Tucson PD view for offense weapon-use rows on a report revision. This CSV targets Records.IncidentReport_AxonOffenses_HowWasTheWeaponUsed because the sample row is an incident report. In V2, that surface exists only under Records.IncidentReport_AxonOffenses and Records.LatestIncidentReport_AxonOffenses — not on other custom forms. Use the views below (or LatestIncidentReport when you need the latest revision only). Field interviews expose weapon use on Records.FieldInterview_CustomPniInformationHowWasTheWeaponUsed instead. IncidentNumber and IncidentId come from Records.EntIncident; resolve them from ReportNumber via the incident-from-report section below.',
+    bulletSections: [
+      {
+        title: 'Records.*_AxonOffenses_HowWasTheWeaponUsed (incident report forms only):',
+        items: AXON_REPORT_FORM_AXON_OFFENSES_HOWWASTHEWEAPONUSED_VIEWS,
+      },
+      {
+        title: 'Other report forms (weapon use on a different view):',
         items: [
-          'Records.CourtDispositionReport_EntUser',
-          'Records.EntCallForService_EntUser',
-          'Records.Form4C_EntUser',
-          'Records.FounDropPropertyForm_EntUser',
-          'Records.GangMemberEval_EntUser',
-          'Records.IFAKReplacement_EntUser',
-          'Records.ImpoundReleaseForm_EntUser',
-          'Records.IncidentReport_EntUser',
-          'Records.LatestIncidentReport_EntUser',
-          'Records.LeadSheet_EntUser',
-          'Records.MotorVehicleFatalities_EntUser',
-          'Records.RecordsOnlyTWXForm_EntUser',
-          'Records.SpecialCircumstancesCanvass_EntUser',
-          'Records.TRACSCitation_EntUser',
-          'Records.TRACSCollision_EntUser',
-          'Records.Warrant_EntUser',
-          'Records.WarrantSupplement_EntUser',
+          'FIELD_INTERVIEW → Records.FieldInterview_CustomPniInformationHowWasTheWeaponUsed',
         ],
+      },
+    ],
+    incidentFromReport: true,
+    columnNoteOverrides: {
+      INCIDENTNUMBER: 'See sidebar →',
+      INCIDENTID: 'See sidebar →',
+      REPORTNUMBER: 'See sidebar →',
+    },
+  },
+  AXON_WARRANTS: {
+    summary:
+      'Join Records.Warrant w to Records.EntWarrant ew on w.AxonWarrant = ew.Id (report fields on Warrant, warrant detail on EntWarrant).',
+  },
+  AXON_WARRANTSCHARGES: {
+    title: 'Connecting warrant charge rows in V2',
+    summary:
+      'V1 axon.WarrantsCharges is one row per charge on a warrant, with report id, warrant header fields, and charge details combined. V2 splits those across Records.Warrant_EntCharge (charge line on the warrant document), Records.EntWarrant (warrant number, type, status), Records.Warrant (report ids), and Records.EntWarrant_AxonCharges (warrant entity key on the charge link). Use the join chain below to rebuild a single logical row.',
+    diagram: {
+      nodes: [
+        {
+          id: 'Warrant_EntCharge',
+          label: 'Records.Warrant_EntCharge',
+          hint: 'ReportFriendlyId, Id, ChargeFriendlyId, Section, Severity, Ucr',
+          connectorType: 'join',
+          connectorText: 'Warrant_EntCharge.ReportFriendlyId = Warrant.ReportFriendlyId',
+        },
+        {
+          id: 'Warrant',
+          label: 'Records.Warrant',
+          hint: 'ReportFriendlyId, Id, AxonWarrant',
+          connectorType: 'join',
+          connectorText: 'Warrant.AxonWarrant = EntWarrant.Id',
+        },
+        {
+          id: 'EntWarrant',
+          label: 'Records.EntWarrant',
+          hint: 'AxonWarrantNumber, AxonType, Status',
+          connectorType: 'join',
+          connectorText:
+            'EntWarrant_AxonCharges.WarrantFriendlyId = EntWarrant.Id (V1 WarrantExternalId → WarrantFriendlyId)',
+        },
+        {
+          id: 'EntWarrant_AxonCharges',
+          label: 'Records.EntWarrant_AxonCharges',
+          hint: 'WarrantFriendlyId — warrant↔charge association',
+        },
+      ],
+    },
+    notes: [
+      'ReportNumber maps to Warrant_EntCharge.ReportFriendlyId; pair with Records.Warrant on the same ReportFriendlyId for document-level ids when needed.',
+      'Warrant header columns (WarrantNumber, WarrantType, Status) come from EntWarrant after joining Warrant.AxonWarrant = EntWarrant.Id — same join as AXON_WARRANTS.',
+    ],
+  },
+  AXON_VEHICLETOOFFENSE: {
+    title: 'Vehicle–offense links on a report',
+    summary:
+      'V1 axon.VehicleToOffense is one Snowflake view for vehicle↔offense relationship rows on any report revision. V2 stores them on a form-specific *_RelVehicleToOffense view — this CSV’s sample uses Records.IncidentReport_RelVehicleToOffense. Use ReportType and ReportTypeName below to pick the parent Records.* document, then that form’s *_RelVehicleToOffense view for From/To ids, involvement, and status fields.',
+    bulletSections: [
+      ...AXON_REPORTS_REPORT_TYPE_BULLETS,
+      {
+        title: 'Examples of Records.*_RelVehicleToOffense views (by report form):',
+        items: AXON_REPORT_FORM_REL_VEHICLE_TO_OFFENSE_VIEWS,
       },
     ],
     incidentFromReport: true,

@@ -1,0 +1,15 @@
+Snowflake Column,Snowflake Example Data,V1 Schema/View,V1 Column,V2 Schema/View,V2 Column,Notes
+REPORTNUMBER,2605-WR-22072,axon.WarrantsCharges,ReportNumber,Records.Warrant_EntCharge,ReportFriendlyId,
+WARRANTEXTERNALID,8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d,axon.WarrantsCharges,WarrantExternalId,Records.EntWarrant_AxonCharges,WarrantFriendlyId,
+WARRANTNUMBER,M1041TR25028340,axon.WarrantsCharges,WarrantNumber,Records.EntWarrant,AxonWarrantNumber,
+WARRANTTYPE,ARREST,axon.WarrantsCharges,WarrantType,Records.EntWarrant,AxonType,
+STATUS,ACTIVE,axon.WarrantsCharges,Status,Records.EntWarrant,Status,
+CHARGEEXTERNALID,192c10e6-826f-42c7-932e-59bde7f51bd2,axon.WarrantsCharges,ChargeExternalId,Records.Warrant_EntCharge,Id,
+CHARGEFRIENDLYID,CHG00003415,axon.WarrantsCharges,ChargeFriendlyId,Records.Warrant_EntCharge,ChargeFriendlyId,
+SECTION,28-701.02A2,axon.WarrantsCharges,Section,Records.Warrant_EntCharge,AxonSection,
+SEVERITY,MISDEMEANOR,axon.WarrantsCharges,Severity,Records.Warrant_EntCharge,AxonSeverity,
+UCR,999,axon.WarrantsCharges,Ucr,Records.Warrant_EntCharge,AxonUcr,
+FILE_NAMES,axon.WarrantsCharges/part-00000-4932b893-1388-467f-aced-f7df0252318c-c000.snappy.parquet,,,,,Snowflake Specific
+FILE_ROW_NUMBER,5227,,,,,Snowflake Specific
+FILE_LAST_MODIFIED,2026-11-05 10:55:14,,,,,Snowflake Specific
+OP,,,,,,Snowflake Specific

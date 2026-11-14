@@ -1,0 +1,20 @@
+Snowflake Column,Snowflake Example Data,V1 Schema/View,V1 Column,V2 Schema/View,V2 Column,Notes
+REPORTID,61117329,axon.VehicleImpound_TucsonPdAz,ReportId,,,No V2 Equivalent
+EXTERNALID,977b254e-29c9-44cf-82b1-b71bd26df6d4,axon.VehicleImpound_TucsonPdAz,ExternalId,Records.IncidentReport_AxonVehicles,ReportId,
+INCIDENTID,de15e874-bd46-4245-bb8b-7f71c3129d0a,axon.VehicleImpound_TucsonPdAz,IncidentId,Records.EntIncident,Id,
+INCIDENTNUMBER,P2610170114,axon.VehicleImpound_TucsonPdAz,IncidentNumber,Records.EntIncident,IncidentFriendlyId,
+REPORTNUMBER,P2610170114-1,axon.VehicleImpound_TucsonPdAz,ReportNumber,Records.IncidentReport_AxonVehicles,ReportFriendlyId,
+VEHICLEEXTERNALID,0893b2a3-61af-46db-975f-303959f3831a,axon.VehicleImpound_TucsonPdAz,VehicleExternalId,Records.IncidentReport_AxonVehicles,Vehicle,
+TWXOPERATORPRIMPOUND,070dca7c-b852-4780-b977-d06f2b65ba79,axon.VehicleImpound_TucsonPdAz,TWXOperatorPrImpound,Records.IncidentReport_AxonVehicles,VehicleImpoundRecordsOnlyTwxOperatorPr,
+IMPOUNDREASON,RECKLESS DRIVING,axon.VehicleImpound_TucsonPdAz,ImpoundReason,Records.IncidentReport_AxonVehicles,VehicleImpoundRecordsOnlyImpoundReason,
+IMPOUNDSTOREDTYPE,MANDATORY_IMPOUND,axon.VehicleImpound_TucsonPdAz,ImpoundStoredType,Records.IncidentReport_AxonVehicles,VehicleImpoundRecordsOnlyImpoundStoredType,
+REPORTUPDATEDAT_INDEXED_UTC,2026-11-03 7:41:10,axon.VehicleImpound_TucsonPdAz,ReportUpdatedAt_Indexed_Utc,Records.IncidentReport_AxonVehicles,UpdatedAt,
+FILE_NAMES,axon_delta/axon.VehicleImpound_TucsonPdAz/delta/load_id=20261104090116/part-00000-5e0975c7-2a89-4116-9551-6f592438ac87-c000.snappy.parquet,,,,,Snowflake Specific
+FILE_ROW_NUMBER,6,,,,,Snowflake Specific
+FILE_LAST_MODIFIED,2026-11-04 9:14:28,,,,,Snowflake Specific
+OP,,,,,,Snowflake Specific
+ETL_LOAD_ID,20261104090116,,,,,Snowflake Specific
+ETL_LOADED_AT,2026-11-04 9:14:27,,,,,Snowflake Specific
+ETL_PREVIOUS_WATERMARK,2026-11-03 9:09:43,,,,,Snowflake Specific
+ETL_EFFECTIVE_START_WATERMARK,2026-11-03 7:09:43,,,,,Snowflake Specific
+ETL_CURRENT_WATERMARK,2026-11-04 9:14:05,,,,,Snowflake Specific
