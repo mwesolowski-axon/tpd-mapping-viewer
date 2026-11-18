@@ -46,8 +46,8 @@ function MappingCanvas({
   // Every row needs the SAME total width for the V1/V2 zones to center the
   // Snowflake column consistently (two equal-width flex zones either side
   // of it) without stretching any individual box. Measure each row's own
-  // natural (unconstrained) zone/Snowflake widths — using offsetWidth so
-  // pan/zoom's CSS transform doesn't skew the numbers — and take the widest
+  // natural (unconstrained) zone/Snowflake widths - using offsetWidth so
+  // pan/zoom's CSS transform doesn't skew the numbers - and take the widest
   // needs across all rows as the shared width every row should use.
   useLayoutEffect(() => {
     setRowWidth(null)
@@ -177,7 +177,7 @@ function MappingCanvas({
 
   // Pan (with a smooth animated transition) so the requested column's row is
   // centered in the viewport at 100% zoom, whenever the sidebar list
-  // requests a jump — resetting zoom guards against being too far
+  // requests a jump - resetting zoom guards against being too far
   // zoomed in/out to actually see the row land in view.
   useEffect(() => {
     if (!focusRequest?.id) return undefined

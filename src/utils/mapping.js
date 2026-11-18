@@ -84,7 +84,7 @@ export function sortColumns(columns, order) {
   if (order === 'desc') {
     return [...columns].sort((a, b) => b.snowflakeColumn.localeCompare(a.snowflakeColumn))
   }
-  // 'default' — the order columns appear in the source CSV.
+  // 'default' - the order columns appear in the source CSV.
   return columns
 }
 

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Papa from 'papaparse'
 import { normalizeRow } from '../utils/mapping'
+import { isReferenceTable } from '../data/referenceTables'
 
 // Loads every table CSV once the manifest is ready so the top omni-search
 // can jump across tables without waiting on a per-table selection first.
@@ -22,6 +23,9 @@ export function useGlobalSearchIndex(tables) {
 
     Promise.all(
       tables.map(async (table) => {
+        if (isReferenceTable(table) || !table.file) {
+          return []
+        }
         const url = `${import.meta.env.BASE_URL}${table.file}`
         const res = await fetch(url)
         if (!res.ok) throw new Error(`Failed to load ${table.file} (${res.status})`)

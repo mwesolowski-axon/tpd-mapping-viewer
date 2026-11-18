@@ -16,11 +16,11 @@ backend.
   parses it with [PapaParse](https://www.papaparse.com/) (which correctly
   handles quoted, multi-line `Notes` cells).
 - UI is a three-pane layout:
-  1. **Sidebar** — searchable list of tables.
-  2. **Column list** — searchable list of Snowflake columns for the selected
+  1. **Sidebar** - searchable list of tables.
+  2. **Column list** - searchable list of Snowflake columns for the selected
      table, each tagged with a mapping status badge (`V1 + V2`, `V1 only`,
      `V2 only`, `Unmapped`). Clicking a column pans the canvas to it.
-  3. **Mapping canvas** — an always-visible, infinite-canvas view of every
+  3. **Mapping canvas** - an always-visible, infinite-canvas view of every
      column's lineage diagram stacked vertically, in the order chosen via the
      **Default / A → Z / Z → A** sort buttons in the toolbar. Each row draws
      `V1 Schema/Column` ← connector → `Snowflake Column (+ example data)` ←
@@ -30,10 +30,10 @@ backend.
      exist, and always kept within the viewport).
 
   The canvas supports:
-  - **Pan** — click and drag anywhere on the canvas background.
-  - **Zoom** — scroll/pinch anywhere on the canvas, or use the slider at the
+  - **Pan** - click and drag anywhere on the canvas background.
+  - **Zoom** - scroll/pinch anywhere on the canvas, or use the slider at the
     bottom of the pane (zooms toward the cursor or the pane center).
-  - **Copy field names** — every V1/Snowflake/V2 column name has a small
+  - **Copy field names** - every V1/Snowflake/V2 column name has a small
     copy icon that copies it to the clipboard and shows a brief,
     non-blocking toast confirmation.
 
@@ -121,10 +121,10 @@ contents of `dist/` to a `gh-pages` branch instead (optional).
    derive notes and V2 targets for every table in `manifest.json` (except
    `AXON_INCIDENTS`, `AXON_CASES`, and `AXON_MOSTRECENTGENERALOFFENSE`, which
    use their own incident paths). The info sidebar and tooltip overrides pick
-   up those rows automatically — you do not need to edit `incidentFromReport.js`
+   up those rows automatically - you do not need to edit `incidentFromReport.js`
    for each new table.
 
-6. Refresh the app — the new table appears in the sidebar automatically.
+6. Refresh the app - the new table appears in the sidebar automatically.
 
 ## Possible future enhancements
 

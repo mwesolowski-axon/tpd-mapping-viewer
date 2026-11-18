@@ -1,8 +1,8 @@
 // Renders a vertical chain of view/table nodes connected top-to-bottom by
 // either a solid "join" connector (labeled with the actual ON condition) or
 // a dashed "derived" connector (labeled with a plain-English explanation of
-// an inferred, non-joined relationship). Driven entirely by data — see
-// src/data/tableInfo.js — so the same component can illustrate any table's
+// an inferred, non-joined relationship). Driven entirely by data - see
+// src/data/tableInfo.js - so the same component can illustrate any table's
 // multi-view lineage, not just this one.
 function JoinDiagram({ nodes }) {
   if (!nodes?.length) return null

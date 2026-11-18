@@ -44,7 +44,7 @@ function serializeDiagram(nodes) {
     const hints = [node.hint, node.derived ? 'derived link (not a direct join)' : null]
       .filter(Boolean)
       .join('; ')
-    lines.push(hints ? `${label} — ${hints}` : label)
+    lines.push(hints ? `${label} - ${hints}` : label)
   }
   return lines.join('\n')
 }
@@ -70,13 +70,29 @@ function serializeJoinHub(hub, spokes) {
 }
 
 function serializeSqlExamples(block) {
-  if (!block?.items?.length) return ''
+  if (!block) return ''
   const lines = [block.title || 'Example queries']
-  for (const item of block.items) {
-    lines.push('')
-    lines.push(item.title || 'Query')
-    lines.push(item.sql || '')
+
+  const appendItems = (items) => {
+    for (const item of items) {
+      lines.push('')
+      lines.push(item.title || 'Query')
+      lines.push(item.sql || '')
+    }
   }
+
+  if (block.groups?.length) {
+    for (const group of block.groups) {
+      if (!group.items?.length) continue
+      lines.push('')
+      lines.push(group.label || 'Queries')
+      appendItems(group.items)
+    }
+    return lines.length > 1 ? lines.join('\n') : ''
+  }
+
+  if (!block.items?.length) return ''
+  appendItems(block.items)
   return lines.join('\n')
 }
 
@@ -92,7 +108,7 @@ function serializeColumnFanout(fanout) {
   lines.push('V2 columns:')
   for (const col of fanout.columns) {
     const chip = fanout.chipNotes?.[col]
-    lines.push(chip ? `  • ${col} — ${chip}` : `  • ${col}`)
+    lines.push(chip ? `  • ${col} - ${chip}` : `  • ${col}`)
   }
   if (fanout.footnote) {
     lines.push('')
@@ -188,7 +204,7 @@ function columnSidebarSnippet(info, column) {
   if (info.columnFanouts?.length) fanouts.push(...info.columnFanouts)
   for (const fanout of fanouts) {
     if (fanout.columns?.includes(column.v2Column) && !chip) {
-      const title = fanout.title ? `${fanout.title} — ` : ''
+      const title = fanout.title ? `${fanout.title} - ` : ''
       parts.push(`${title}V2 column ${column.v2Column} (see table-wide fan-out section).`)
     }
   }

@@ -5,8 +5,8 @@ REPORTTYPE,GENERAL_OFFENSE,axon.Reports_TucsonPdAz,ReportType,,,See Sidebar
 REPORTTYPENAME,Incident Report,axon.Reports_TucsonPdAz,ReportTypeName,,,See Sidebar
 REPORTCATEGORY,RecordsReport,axon.Reports_TucsonPdAz,ReportCategory,,,See Sidebar
 AUTHORID,ebff75c8-25e4-4a4a-910e-d024d4dc0855,axon.Reports_TucsonPdAz,AuthorId,Records.IncidentReport,AuthorId,
-AUTHOR,VHorner1,axon.Reports_TucsonPdAz,Author,Records.Officer,Username,
-AUTHORBADGENUMBER,201144,axon.Reports_TucsonPdAz,AuthorBadgeNumber,Records.Officer,BadgeNumber,
+AUTHOR,JOfficer1,axon.Reports_TucsonPdAz,Author,Records.Officer,Username,
+AUTHORBADGENUMBER,123456,axon.Reports_TucsonPdAz,AuthorBadgeNumber,Records.Officer,BadgeNumber,
 ISDRAFT,FALSE,axon.Reports_TucsonPdAz,IsDraft,Records.IncidentReport,IsDraft,
 NIBRSCOMPLIANT,TRUE,axon.Reports_TucsonPdAz,NibrsCompliant,Records.IncidentReport,NibrsCompliant,
 SEQUENCEID,1,axon.Reports_TucsonPdAz,SequenceId,Records.IncidentReport,SequenceId,

@@ -32,7 +32,7 @@ function withInlineCode(text) {
 // Illustrates a "one V1 column -> many V2 columns" relationship: a single
 // V1 column that packed multiple values into separate rows (e.g. CASEFACTOR)
 // gets replaced in V2 by one dedicated column per value. Purely
-// presentational — driven by the columnFanout data on a TABLE_INFO entry
+// presentational - driven by the columnFanout data on a TABLE_INFO entry
 // (see src/data/tableInfo.js).
 function ColumnFanout({ title, intro, legend, columns, chipNotes, footnote }) {
   if (!columns?.length) return null

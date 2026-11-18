@@ -11,6 +11,11 @@ export default defineConfig({
   // Relative base so the built site works from any path/subfolder on GitHub Pages
   base: './',
   plugins: [react()],
+  server: {
+    fs: {
+      allow: [projectDir, path.resolve(projectDir, '..')],
+    },
+  },
   resolve: {
     // exceljs "main" targets Node; the min bundle works in the browser + Vite dev.
     alias: {

@@ -4,7 +4,6 @@ import ColumnList from './components/ColumnList'
 import MappingCanvas from './components/MappingCanvas'
 import InfoSidebar from './components/InfoSidebar'
 import GlobalSearchBar from './components/GlobalSearchBar'
-import MappingProgressBar from './components/MappingProgressBar'
 import LinkContextMenu from './components/LinkContextMenu'
 import { useManifest } from './hooks/useManifest'
 import { useTableData } from './hooks/useTableData'
@@ -19,6 +18,8 @@ import { ToastProvider, useToast } from './context/ToastContext'
 import { TABLE_INFO } from './data/tableInfo'
 import { getTableInfo, tableHasInfoSidebar } from './data/tableInfoHelpers'
 import { downloadTableExport } from './utils/tableExport'
+import ReferenceTablePage from './components/ReferenceTablePage'
+import { isReferenceTable } from './data/referenceTables'
 
 function AppContent() {
   const { showToast } = useToast()
@@ -124,10 +125,14 @@ function AppContent() {
     )
   }, [columns, sortOrder, selectedTable, showSnowflakeSpecific, focusRequest?.id])
 
-  const hasInfoSidebar = Boolean(
-    selectedTable &&
-      tableHasInfoSidebar(TABLE_INFO[selectedTable.id], selectedTable.id, columns),
-  )
+  const isReferencePage = Boolean(selectedTable && isReferenceTable(selectedTable))
+
+  const hasInfoSidebar =
+    !isReferencePage &&
+    Boolean(
+      selectedTable &&
+        tableHasInfoSidebar(TABLE_INFO[selectedTable.id], selectedTable.id, columns),
+    )
 
   const openLinkMenu = useCallback((event, tableId, columnId, options = {}) => {
     if (!tableId) return
@@ -201,9 +206,10 @@ function AppContent() {
           indexStatus={globalIndexStatus}
           onSelectResult={handleGlobalSearchSelect}
         />
-        <MappingProgressBar tables={tables} tablesStatus={tablesStatus} />
       </div>
-      <div className={`app-shell${hasInfoSidebar ? ' has-info-sidebar' : ''}`}>
+      <div
+        className={`app-shell${isReferencePage ? ' is-reference' : ''}${hasInfoSidebar ? ' has-info-sidebar' : ''}`}
+      >
         <Sidebar
           tables={tables}
           tablesStatus={tablesStatus}
@@ -213,30 +219,36 @@ function AppContent() {
           searchQuery={tableSearch}
           onSearchChange={setTableSearch}
         />
-        <ColumnList
-          table={selectedTable}
-          columns={displayColumns}
-          totalColumnCount={columns.length}
-          status={columnsStatus}
-          selectedColumnId={focusRequest?.id ?? null}
-          onSelectColumn={handleSelectColumn}
-          onLinkContextMenu={openLinkMenu}
-          searchQuery={columnSearch}
-          onSearchChange={setColumnSearch}
-        />
-        <MappingCanvas
-          table={selectedTable}
-          columns={displayColumns}
-          totalColumnCount={columns.length}
-          status={columnsStatus}
-          sortOrder={sortOrder}
-          onSortChange={setSortOrder}
-          showSnowflakeSpecific={showSnowflakeSpecific}
-          onShowSnowflakeSpecificChange={setShowSnowflakeSpecific}
-          focusRequest={focusRequest}
-          onLinkContextMenu={openLinkMenu}
-        />
-        <InfoSidebar table={selectedTable} columns={columns} />
+        {isReferencePage ? (
+          <ReferenceTablePage table={selectedTable} />
+        ) : (
+          <>
+            <ColumnList
+              table={selectedTable}
+              columns={displayColumns}
+              totalColumnCount={columns.length}
+              status={columnsStatus}
+              selectedColumnId={focusRequest?.id ?? null}
+              onSelectColumn={handleSelectColumn}
+              onLinkContextMenu={openLinkMenu}
+              searchQuery={columnSearch}
+              onSearchChange={setColumnSearch}
+            />
+            <MappingCanvas
+              table={selectedTable}
+              columns={displayColumns}
+              totalColumnCount={columns.length}
+              status={columnsStatus}
+              sortOrder={sortOrder}
+              onSortChange={setSortOrder}
+              showSnowflakeSpecific={showSnowflakeSpecific}
+              onShowSnowflakeSpecificChange={setShowSnowflakeSpecific}
+              focusRequest={focusRequest}
+              onLinkContextMenu={openLinkMenu}
+            />
+            <InfoSidebar table={selectedTable} columns={columns} />
+          </>
+        )}
       </div>
       <LinkContextMenu
         menu={linkMenu}

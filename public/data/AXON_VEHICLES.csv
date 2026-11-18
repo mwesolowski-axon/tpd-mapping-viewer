@@ -8,7 +8,7 @@ YEAR,2013,axon.Vehicles,Year,Records.IncidentReport_EntVehicle,AxonYear,
 LICENSEPLATEPLACEMENT,REAR,axon.Vehicles,LicensePlatePlacement,Records.IncidentReport_EntVehicle,AxonLicensePlatePlacement,
 LICENSEPLATEMONTH,10,axon.Vehicles,LicensePlateMonth,Records.IncidentReport_EntVehicle,AxonLicensePlateMonth,
 LICENSEPLATEYEAR,2024,axon.Vehicles,LicensePlateYear,Records.IncidentReport_EntVehicle,AxonLicensePlateYear,
-VIN,1GNSCDF03DS126121,axon.Vehicles,Vin,Records.IncidentReport_EntVehicle,AxonVin,
+VIN,1HGCM82633A123456,axon.Vehicles,Vin,Records.IncidentReport_EntVehicle,AxonVin,
 STYLE,CARRY_ALL_RUGGED_TRAILER,axon.Vehicles,Style,Records.IncidentReport_EntVehicle,AxonStyle,
 MONETARYVALUECENTS,1100000,axon.Vehicles,MonetaryValueCents,Records.IncidentReport_EntVehicle,AxonMonetaryValueCents,
 GENERALDESCRIPTION,"VEHICLE RECOVERED, BOTH PLATE AND VEHICLE BURNT. PLATE WAS UNABLE TO BE VERIFIED DUE TO IT BEING",axon.Vehicles,GeneralDescription,Records.IncidentReport_EntVehicle,AxonGeneralDescription,
@@ -22,7 +22,7 @@ LICENSEPLATETYPE,PC,axon.Vehicles,LicensePlateType,Records.IncidentReport_EntVeh
 INSURANCENUMBER,987654321,axon.Vehicles,InsuranceNumber,Records.IncidentReport_EntVehicle,AxonInsuranceNumber,
 INSURANCEPROVIDER,PROGRESSIVE,axon.Vehicles,InsuranceProvider,Records.IncidentReport_EntVehicle,AxonInsuranceProvider,
 RECOVEREDVALUECENTS,1100000,axon.Vehicles,RecoveredValueCents,Records.IncidentReport_EntVehicle,AxonRecoveredValueCents,
-VEHICLERAWDATA,"{""axon"":{""color"":""BLACK"",""generalDescription"":""VEHICLE RECOVERED, BOTH PLATE AND VEHICLE BURNT. PLATE WAS UNABLE TO BE VERIFIED DUE TO IT BEING "",""licensePlateMonth"":""10"",""licensePlatePlacement"":""REAR"",""licensePlateYear"":2024,""make"":""CHEVROLET"",""model"":""TAHOE"",""monetaryValueCents"":1100000,""recoveredValueCents"":1100000,""style"":""CARRY_ALL_RUGGED_TRAILER"",""type"":""AUTOMOBILES"",""vin"":""1GNSCDF03DS126121"",""year"":2013},""id"":""61598071-0bc9-4184-a63e-b3fdbd652c8c"",""friendlyId"":""VEH2400007437""}",axon.Vehicles,VehicleRawData,,,Raw form json data is not exposed in V2
+VEHICLERAWDATA,"{""axon"":{""color"":""BLACK"",""generalDescription"":""EXAMPLE VEHICLE DESCRIPTION REDACTED"",""licensePlateMonth"":""10"",""licensePlatePlacement"":""REAR"",""licensePlateYear"":2024,""make"":""CHEVROLET"",""model"":""TAHOE"",""type"":""AUTOMOBILES"",""vin"":""1HGCM82633A123456"",""year"":2013},""id"":""61598071-0bc9-4184-a63e-b3fdbd652c8c"",""friendlyId"":""VEH2400007437""}",axon.Vehicles,VehicleRawData,,,Raw form json data is not exposed in V2
 REPORTCREATEDAT_INDEXED_UTC,2024-03-11 21:42:44,axon.Vehicles,ReportCreatedAt_Indexed_Utc,Records.IncidentReport_EntVehicle,CreatedAt,
 REPORTUPDATEDAT_INDEXED_UTC,2026-08-06 16:22:42,axon.Vehicles,ReportUpdatedAt_Indexed_Utc,Records.IncidentReport_EntVehicle,UpdatedAt,
 FILE_NAMES,axon.Vehicles/part-00002-de6d28cc-088a-492d-81a6-12d1f21d0cb1-c000.snappy.parquet,,,,,Snowflake Specific

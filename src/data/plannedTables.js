@@ -54,11 +54,6 @@ export const PLANNED_TABLE_IDS = [
   'AXON_VEHICLETOOFFENSE',
   'AXON_WARRANTS',
   'AXON_WARRANTSCHARGES',
-  'DT_ARRESTANDCITATIONCHARGES',
-  'DT_MOSTRECENTGENERALOFFENSE',
-  'DT_NARRATIVES',
-  'DT_REPORTS',
-  'DT_WEAPONSUSED_TUCSONPDAZ',
   'DWELEMENTMAPENTITIES',
   'DWFORMS',
   'DWINCIDENTS',
@@ -72,19 +67,14 @@ export const PLANNED_TABLE_IDS = [
   'DW_ARRESTS',
   'DW_CITATIONS',
   'DW_ENTITYRELATIONS',
-  'DW_FLAGCATEGORIES__OLD',
   'DW_FLAGS__OLD',
   'DW_OFFENSES',
   'DW_OFFENSETOCHARGE',
-  'DW_OFFICERS',
-  'DW_PERSONTOARREST',
-  'DW_REPORTS',
   'DW_TASKACTIONS',
 ]
 
 export function plannedTableCategory(id) {
   if (id.startsWith('AXON_')) return 'axon'
-  if (id.startsWith('DT_')) return 'dt'
   if (id.startsWith('DW')) return 'dw'
   return 'other'
 }

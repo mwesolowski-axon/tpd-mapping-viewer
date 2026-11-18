@@ -14,7 +14,7 @@ function CopyButton({ value, label, title }) {
       await navigator.clipboard.writeText(value)
       showToast(`Copied "${value}"`)
     } catch {
-      showToast('Could not copy — clipboard unavailable')
+      showToast('Could not copy - clipboard unavailable')
     }
   }
 

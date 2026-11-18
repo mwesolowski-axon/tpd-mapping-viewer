@@ -6,8 +6,8 @@
 //
 // A spoke can optionally continue through its own short `chain` of further
 // hops (e.g. hub -> bridge view -> final view) when that particular link
-// isn't a direct join to the hub. Driven entirely by data — see
-// src/data/tableInfo.js — so it can illustrate any table's hub-shaped
+// isn't a direct join to the hub. Driven entirely by data - see
+// src/data/tableInfo.js - so it can illustrate any table's hub-shaped
 // lineage, not just one specific table.
 function JoinConnector({ text }) {
   return (

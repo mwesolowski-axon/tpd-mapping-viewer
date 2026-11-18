@@ -10,7 +10,7 @@ PHONENUMBERTYPE,HOME,axon.ContactInformationPhoneNumbers,PhoneNumberType,Inciden
 FIRSTNAME,ALANSO,axon.ContactInformationPhoneNumbers,FirstName,IncidentReport_EntPerson,AxonFirstName,
 MIDDLENAME,RICARDO,axon.ContactInformationPhoneNumbers,MiddleName,IncidentReport_EntPerson,AxonMiddleName,
 REPORTCREATEDAT_INDEXED_UTC,2026-01-01 8:06:17,axon.ContactInformationPhoneNumbers,ReportCreatedAt_Indexed_Utc,IncidentReport_EntPerson_AxonContactPhoneNumbers,CreatedAt,
-PHONENUMBER,520-5898447,axon.ContactInformationPhoneNumbers,PhoneNumber,IncidentReport_EntPerson_AxonContactPhoneNumbers,Value,
+PHONENUMBER,520-555-0103,axon.ContactInformationPhoneNumbers,PhoneNumber,IncidentReport_EntPerson_AxonContactPhoneNumbers,Value,
 INCIDENTEXTERNALID,6bac68f3-3d32-45b6-af30-3aa66d0dc8fb,axon.ContactInformationPhoneNumbers,IncidentExternalId,Records.EntIncident,Id,Derive via ReportFriendlyId (ReportNumber): EntDocument → RelIncidentDocument → EntIncident.Id. See sidebar for query.
 FILE_NAMES,axon.contactinformationphonenumbers/part-00009-b37efb3c-c9b7-4ebb-b81a-a11a4f832514-c000.snappy.parquet,,,,,Snowflake Specific
 FILE_ROW_NUMBER,181935,,,,,Snowflake Specific
@@ -20,9 +20,4 @@ ETL_LOAD_ID,,,,,,Snowflake Specific
 ETL_LOADED_AT,,,,,,Snowflake Specific
 ETL_PREVIOUS_WATERMARK,,,,,,Snowflake Specific
 ETL_EFFECTIVE_START_WATERMARK,,,,,,Snowflake Specific
-ETL_CURRENT_WATERMARK,,,,,,"Snowflake Specific
-""""""""""""""""
-""""""""
-""""
-""
-"
+ETL_CURRENT_WATERMARK,,,,,,Snowflake Specific

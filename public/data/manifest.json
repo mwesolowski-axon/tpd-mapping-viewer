@@ -1,6 +1,11 @@
 {
   "tables": [
     {
+      "id": "AXON_ARRESTANDCITATIONCHARGES",
+      "name": "AXON_ARRESTANDCITATIONCHARGES",
+      "kind": "reference"
+    },
+    {
       "id": "AXON_ARRESTS",
       "name": "AXON_ARRESTS",
       "file": "data/AXON_ARRESTS.csv"
@@ -269,6 +274,91 @@
       "id": "AXON_WEAPONSUSED_TUCSONPDAZ",
       "name": "AXON_WEAPONSUSED_TUCSONPDAZ",
       "file": "data/AXON_WEAPONSUSED_TUCSONPDAZ.csv"
+    },
+    {
+      "id": "DWFORMS",
+      "name": "DWFORMS",
+      "kind": "reference"
+    },
+    {
+      "id": "DWINCIDENTS",
+      "name": "DWINCIDENTS",
+      "kind": "reference"
+    },
+    {
+      "id": "DWNARRATIVES",
+      "name": "DWNARRATIVES",
+      "kind": "reference"
+    },
+    {
+      "id": "DWOFFICERS",
+      "name": "DWOFFICERS",
+      "kind": "reference"
+    },
+    {
+      "id": "DWPERSONTOARREST",
+      "name": "DWPERSONTOARREST",
+      "kind": "reference"
+    },
+    {
+      "id": "DWRELATIONS",
+      "name": "DWRELATIONS",
+      "kind": "reference"
+    },
+    {
+      "id": "DWREPORTS",
+      "name": "DWREPORTS",
+      "kind": "reference"
+    },
+    {
+      "id": "DWRESTRICTIONS",
+      "name": "DWRESTRICTIONS",
+      "kind": "reference"
+    },
+    {
+      "id": "DWTASKS",
+      "name": "DWTASKS",
+      "kind": "reference"
+    },
+    {
+      "id": "DW_ARRESTS",
+      "name": "DW_ARRESTS",
+      "kind": "reference"
+    },
+    {
+      "id": "DW_CITATIONS",
+      "name": "DW_CITATIONS",
+      "kind": "reference"
+    },
+    {
+      "id": "DW_ENTITYRELATIONS",
+      "name": "DW_ENTITYRELATIONS",
+      "kind": "reference"
+    },
+    {
+      "id": "DW_FLAGS__OLD",
+      "name": "DW_FLAGS__OLD",
+      "kind": "reference"
+    },
+    {
+      "id": "DW_OFFENSES",
+      "name": "DW_OFFENSES",
+      "kind": "reference"
+    },
+    {
+      "id": "DW_OFFENSETOCHARGE",
+      "name": "DW_OFFENSETOCHARGE",
+      "kind": "reference"
+    },
+    {
+      "id": "DW_TASKACTIONS",
+      "name": "DW_TASKACTIONS",
+      "kind": "reference"
+    },
+    {
+      "id": "DWELEMENTMAPENTITIES",
+      "name": "DWELEMENTMAPENTITIES",
+      "kind": "reference"
     }
   ]
 }

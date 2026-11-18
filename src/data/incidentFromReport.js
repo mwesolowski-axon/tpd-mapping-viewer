@@ -119,7 +119,7 @@ export const INCIDENT_FROM_REPORT_TABLE_IDS = new Set([
   'AXON_WEAPONSUSED_TUCSONPDAZ',
 ])
 
-/** Tables with custom incident joins — do not apply report-from-document CSV notes. */
+/** Tables with custom incident joins - do not apply report-from-document CSV notes. */
 export const INCIDENT_FROM_REPORT_EXCLUDED_TABLE_IDS = new Set([
   'AXON_CASES',
   'AXON_INCIDENTS',

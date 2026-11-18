@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Papa from 'papaparse'
 import { normalizeRow } from '../utils/mapping'
+import { isReferenceTable } from '../data/referenceTables'
 
 // Fetches and parses a single table's CSV file into normalized column rows.
 // PapaParse handles quoted multi-line fields correctly (e.g. Notes cells
@@ -14,6 +15,13 @@ export function useTableData(table) {
     if (!table) {
       setColumns([])
       setStatus('idle')
+      return undefined
+    }
+
+    if (isReferenceTable(table)) {
+      setColumns([])
+      setStatus('success')
+      setError(null)
       return undefined
     }
 

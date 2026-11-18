@@ -1,29 +1,29 @@
 Snowflake Column,Snowflake Example Data,V1 Schema/View,V1 Column,V2 Schema/View,V2 Column,Notes
 EXTERNALID,8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d,axon.Warrants,ExternalId,Records.EntWarrant,Id,
-WARRANTNUMBER,M1041TR25028340,axon.Warrants,WarrantNumber,Records.EntWarrant,AxonWarrantNumber,
+WARRANTNUMBER,M1999XX25000001,axon.Warrants,WarrantNumber,Records.EntWarrant,AxonWarrantNumber,
 WARRANTTYPE,ARREST,axon.Warrants,WarrantType,Records.EntWarrant,AxonType,
 EXPIRATIONDATE,2135-05-29 7:00:00,axon.Warrants,ExpirationDate,Records.EntWarrant,AxonExpirationDate,
 ISSUEDDATE,2026-05-28 7:00:00,axon.Warrants,IssuedDate,Records.EntWarrant,AxonIssuedDate,
-ISSUEDBY,Tucson City Court,axon.Warrants,IssuedBy,Records.EntWarrant,AxonIssuedBy,
+ISSUEDBY,Example City Court,axon.Warrants,IssuedBy,Records.EntWarrant,AxonIssuedBy,
 RECEIVEDDATE,2026-05-29 7:00:00,axon.Warrants,ReceivedDate,Records.EntWarrant,AxonReceivedDate,
 STATUS,ACTIVE,axon.Warrants,Status,Records.EntWarrant,Status,
-OBTAININGOFFICER,51785,axon.Warrants,ObtainingOfficer,Records.EntWarrant,AxonObtainingOfficer,
+OBTAININGOFFICER,123456,axon.Warrants,ObtainingOfficer,Records.EntWarrant,AxonObtainingOfficer,
 RELATEDCASENUMBER,P2507250215,axon.Warrants,RelatedCaseNumber,Records.EntWarrant,AxonRelatedCaseNumber,
 TELETYPENUMBER,,axon.Warrants,TeletypeNumber,Records.EntWarrant,CustomAxonTeletypeNumber,
 STATENUMBER,,axon.Warrants,StateNumber,Records.EntWarrant,AxonStateNumber,
 NICNUMBER,,axon.Warrants,NICNumber,Records.EntWarrant,AxonNicNumber,
 ORIGINALCOPY,,axon.Warrants,OriginalCopy,Records.EntWarrant,AxonOriginalCopy,
-ASSIGNEDOFFICER,51785,axon.Warrants,AssignedOfficer,Records.EntWarrant,AxonAssignedOfficer,
+ASSIGNEDOFFICER,123456,axon.Warrants,AssignedOfficer,Records.EntWarrant,AxonAssignedOfficer,
 COURT,AZ010011J,axon.Warrants,Court,Records.EntWarrant,AxonCourt,
-JUDGE,KLOTZ,axon.Warrants,Judge,Records.EntWarrant,AxonJudge,
+JUDGE,REDACTED,axon.Warrants,Judge,Records.EntWarrant,AxonJudge,
 EXTRADITION,CO,axon.Warrants,Extradition,Records.EntWarrant,AxonExtradition,
 BONDAMOUNT,25000,axon.Warrants,BondAmount,Records.EntWarrant,AxonBondAmountCents,
 SERVICEFINEPAYMENT,,axon.Warrants,ServiceFinePayment,Records.EntWarrant,AxonServiceFinePaymentCents,
-NOTES,WILL EXTRADITE TO PIMA COUNTY JAIL IN TUCSON ONLY,axon.Warrants,Notes,Records.EntWarrant,AxonNotes,
+NOTES,EXAMPLE WARRANT NOTES REDACTED,axon.Warrants,Notes,Records.EntWarrant,AxonNotes,
 SERVEDTOEXTERNALID,315753e2-d607-414c-82fe-54b970aafcc6,axon.Warrants,ServedToExternalId,Records.EntWarrant,AxonServedTo,
 REPORTNUMBER,2605-WR-22072,axon.Warrants,ReportNumber,Records.Warrant,ReportFriendlyId,
 REPORTEXTERNALID,064d4c81-8b8d-4696-becc-6375773939a8,axon.Warrants,ReportExternalId,Records.Warrant,Id,
-WARRANTRAWDATA,"{""createdAt"":""2026-05-29T11:01:33.328Z"",""data"":{""axon"":{""assignedOfficer"":""51785 "",""bondAmountCents"":25000,""charges"":[{""charge"":""192c10e6-826f-42c7-932e-59bde7f51bd2""}],""court"":""AZ010011J"",""expirationDate"":""2135-05-29T07:00:00+00:00"",""extradition"":""CO"",""issuedBy"":""Tucson City Court"",""issuedDate"":""2026-05-28T07:00:00+00:00"",""judge"":""KLOTZ"",""notes"":""WILL EXTRADITE TO PIMA COUNTY JAIL IN TUCSON ONLY "",""obtainingOfficer"":""51785"",""receivedDate"":""2026-05-29T07:00:00.000Z"",""relatedCaseNumber"":""P2507250215"",""servedTo"":""315753e2-d607-414c-82fe-54b970aafcc6"",""type"":""ARREST"",""warrantNumber"":""M1041TR25028340""},""id"":""8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d""},""deleted"":false,""friendlyId"":""8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d"",""id"":""8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d"",""isDraft"":false,""isRestrictedForUser"":false,""relatedIncidentEntities"":{""documents"":{""results"":[{""friendlyId"":""2605-WR-22072"",""id"":""064d4c81-8b8d-4696-becc-6375773939a8""}],""totalResults"":1}},""status"":""ACTIVE"",""submodule"":""RECORDS"",""txid"":""383bea4f-5b76-11f1-a6f3-ae8dab7ca6fd"",""updatedAt"":""2026-05-29T15:51:13.296Z""}",axon.Warrants,WarrantRawData,,,Raw form json data is not exposed in V2
+WARRANTRAWDATA,"{""createdAt"":""2026-05-29T11:01:33.328Z"",""data"":{""axon"":{""assignedOfficer"":""123456 "",""bondAmountCents"":25000,""charges"":[{""charge"":""192c10e6-826f-42c7-932e-59bde7f51bd2""}],""court"":""AZ010011J"",""expirationDate"":""2135-05-29T07:00:00+00:00"",""extradition"":""CO"",""issuedBy"":""Example City Court"",""issuedDate"":""2026-05-28T07:00:00+00:00"",""judge"":""REDACTED"",""notes"":""EXAMPLE WARRANT NOTES REDACTED"",""obtainingOfficer"":""123456"",""receivedDate"":""2026-05-29T07:00:00.000Z"",""relatedCaseNumber"":""P2507250215"",""servedTo"":""315753e2-d607-414c-82fe-54b970aafcc6"",""type"":""ARREST"",""warrantNumber"":""M1999XX25000001""},""id"":""8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d""},""deleted"":false,""friendlyId"":""8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d"",""id"":""8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d"",""isDraft"":false,""isRestrictedForUser"":false}",axon.Warrants,WarrantRawData,,,Raw form json data is not exposed in V2
 FILE_NAMES,axon.Warrants/part-00000-be8fb5db-a688-4c17-83e3-01db8df31727-c000.snappy.parquet,,,,,Snowflake Specific
 FILE_ROW_NUMBER,2379,,,,,Snowflake Specific
 FILE_LAST_MODIFIED,2026-11-05 10:55:30,,,,,Snowflake Specific

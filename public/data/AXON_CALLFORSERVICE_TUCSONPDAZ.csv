@@ -9,10 +9,5 @@ CALLFORSERVICECREATEDDATE,,axon.CallForService_TucsonPdAz,CallForServiceCreatedD
 CFSID,E243321421,axon.CallForService_TucsonPdAz,cfsId,Records.EntCallForService,AxonCfsId,
 CALLTYPE,UNWANT,axon.CallForService_TucsonPdAz,callType,Records.EntCallForService,AxonCallType,
 DISPOSITION,UNWANTED PERSON/TRESPASSER,axon.CallForService_TucsonPdAz,disposition,Records.EntCallForService,AxonDisposition,
-LATITUDE,32.1882844,axon.CallForService_TucsonPdAz,latitude,Records.EntCallForService_AxonLocation,AxonLat,
-LONGITUDE,-110.9694416,axon.CallForService_TucsonPdAz,longtidue,Records.EntCallForService_AxonLocation,AxonLon,"
-""""""""""""""""
-""""""""
-""""
-""
-"
+LATITUDE,32.200000,axon.CallForService_TucsonPdAz,latitude,Records.EntCallForService_AxonLocation,AxonLat,
+LONGITUDE,-110.900000,axon.CallForService_TucsonPdAz,longtidue,Records.EntCallForService_AxonLocation,AxonLon,

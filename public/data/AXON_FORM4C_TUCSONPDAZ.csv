@@ -8,7 +8,7 @@ REPORTSTATUS,INDELIBLE,axon.Form4C_TucsonPdAz,ReportStatus,Records.Form4C,IsDraf
 
 V1/Snowflake contains NULL/INDELIBLE while V2 has IsDraft = 0/1"
 INCIDENTDATE,2026-10-06T07:00:00.000Z,axon.Form4C_TucsonPdAz,IncidentDate,Records.Form4C,CustomForm4CIncidentDate,
-AUTHORNAME,SAustin1,axon.Form4C_TucsonPdAz,AuthorName,Records.Officer,Username,
+AUTHORNAME,JOfficer1,axon.Form4C_TucsonPdAz,AuthorName,Records.Officer,Username,
 AUTHORID,91693afc-187c-4bef-bc95-af099412498d,axon.Form4C_TucsonPdAz,AuthorID,Records.Form4C,AuthorId,
 OFFENDEREXTERNALID,488358a6-4cfa-4f86-abb6-08baec85f9b2,axon.Form4C_TucsonPdAz,OffenderExternalID,Records.Form4C,CustomForm4COffender,
 OFFENDERFIRSTNAME,JOHN,axon.Form4C_TucsonPdAz,OffenderFirstName,Records.Form4C_EntPerson,AxonFirstName,
@@ -51,9 +51,4 @@ REFERRALACTION,NO_REFERRAL,axon.Form4C_TucsonPdAz,ReferralAction,Records.Form4C,
 FILE_NAMES,axon.Form4c_TucsonPdAz/part-00000-8c7b3b27-76eb-48dc-87c1-d1d0b3cda104-c000.snappy.parquet,,,,,Snowflake Specific
 FILE_ROW_NUMBER,12529,,,,,Snowflake Specific
 FILE_LAST_MODIFIED,2026-10-07 10:45:07,,,,,Snowflake Specific
-OP,,,,,,"Snowflake Specific
-""""""""""""""""
-""""""""
-""""
-""
-"
+OP,,,,,,Snowflake Specific

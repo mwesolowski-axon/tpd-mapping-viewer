@@ -16,9 +16,4 @@ ETL_LOAD_ID,20261010090113,,,,,Snowflake Specific
 ETL_LOADED_AT,2026-10-10 9:09:04,,,,,Snowflake Specific
 ETL_PREVIOUS_WATERMARK,2026-10-09 9:12:50,,,,,Snowflake Specific
 ETL_EFFECTIVE_START_WATERMARK,2026-10-09 7:12:50,,,,,Snowflake Specific
-ETL_CURRENT_WATERMARK,2026-10-10 9:07:07,,,,,"Snowflake Specific
-""""""""""""""""
-""""""""
-""""
-""
-"
+ETL_CURRENT_WATERMARK,2026-10-10 9:07:07,,,,,Snowflake Specific

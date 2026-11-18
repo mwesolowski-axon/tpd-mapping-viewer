@@ -87,7 +87,6 @@ function MappingProgressBar({ tables, tablesStatus }) {
       {detailsOpen && (
         <div id="mapping-progress-details" className="mapping-progress-details">
           <ProgressRow label="AXON" summary={progress.axon} />
-          <ProgressRow label="DT" summary={progress.dt} />
           <ProgressRow label="DW" summary={progress.dw} />
         </div>
       )}

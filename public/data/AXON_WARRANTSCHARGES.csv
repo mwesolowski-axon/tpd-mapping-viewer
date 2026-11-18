@@ -1,7 +1,7 @@
 Snowflake Column,Snowflake Example Data,V1 Schema/View,V1 Column,V2 Schema/View,V2 Column,Notes
 REPORTNUMBER,2605-WR-22072,axon.WarrantsCharges,ReportNumber,Records.Warrant_EntCharge,ReportFriendlyId,
 WARRANTEXTERNALID,8a39f8ec-42cf-4770-9d38-5ad4aea9ae5d,axon.WarrantsCharges,WarrantExternalId,Records.EntWarrant_AxonCharges,WarrantFriendlyId,
-WARRANTNUMBER,M1041TR25028340,axon.WarrantsCharges,WarrantNumber,Records.EntWarrant,AxonWarrantNumber,
+WARRANTNUMBER,M1999XX25000001,axon.WarrantsCharges,WarrantNumber,Records.EntWarrant,AxonWarrantNumber,
 WARRANTTYPE,ARREST,axon.WarrantsCharges,WarrantType,Records.EntWarrant,AxonType,
 STATUS,ACTIVE,axon.WarrantsCharges,Status,Records.EntWarrant,Status,
 CHARGEEXTERNALID,192c10e6-826f-42c7-932e-59bde7f51bd2,axon.WarrantsCharges,ChargeExternalId,Records.Warrant_EntCharge,Id,

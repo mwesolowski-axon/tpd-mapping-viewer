@@ -8,9 +8,4 @@ REPORTUPDATEDAT_INDEXED_UTC,2026-01-24 13:10:44,axon.OffenseWeaponsUsed,ReportUp
 FILE_NAMES,axon.offenseweaponsused/part-00000-0755f14a-0671-4ccd-9609-7bed2c59090d-c000.snappy.parquet,,,,,Snowflake Specific
 FILE_ROW_NUMBER,220299,,,,,Snowflake Specific
 FILE_LAST_MODIFIED,2026-10-26 10:49:04,,,,,Snowflake Specific
-OP,,,,,,"Snowflake Specific
-""""""""""""""""
-""""""""
-""""
-""
-"
+OP,,,,,,Snowflake Specific

@@ -10,7 +10,7 @@ function pct(done, total) {
  */
 export function computeMappingProgress(manifestTableIds) {
   const completed = new Set(manifestTableIds)
-  const groups = { axon: [], dt: [], dw: [], other: [] }
+  const groups = { axon: [], dw: [], other: [] }
 
   for (const id of PLANNED_TABLE_IDS) {
     groups[plannedTableCategory(id)].push(id)
@@ -27,7 +27,6 @@ export function computeMappingProgress(manifestTableIds) {
   return {
     overall,
     axon: summarize(groups.axon),
-    dt: summarize(groups.dt),
     dw: summarize(groups.dw),
   }
 }
