@@ -377,7 +377,7 @@ export const TABLE_INFO = {
       {
         title: 'Repository scripts',
         summary:
-          'Source-of-truth queries live at the repo root (Data Store Migration workspace). Use *_NO_DATE_FILTER.sql to (re)build full views; use AXON_ARRESTANDCITATIONCHARGES_V1.sql and _V2.sql when you need @StartDate / @EndDate on UpdatedAt_Indexed_UTC.',
+          'Source-of-truth queries live in src/data/sql/ in this repo. Use *_NO_DATE_FILTER.sql to (re)build full views; use AXON_ARRESTANDCITATIONCHARGES_V1.sql and _V2.sql when you need @StartDate / @EndDate on UpdatedAt_Indexed_UTC.',
         sqlExamples: ARREST_AND_CITATION_CHARGES_SQL_EXAMPLES,
       },
       {

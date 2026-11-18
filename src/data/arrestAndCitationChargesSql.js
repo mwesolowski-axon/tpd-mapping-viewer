@@ -1,9 +1,9 @@
-import v1NoDateFilter from '../../../AXON_ARRESTANDCITATIONCHARGES_V1_NO_DATE_FILTER.sql?raw'
-import v1Dated from '../../../AXON_ARRESTANDCITATIONCHARGES_V1.sql?raw'
-import v2NoDateFilter from '../../../AXON_ARRESTANDCITATIONCHARGES_V2_NO_DATE_FILTER.sql?raw'
-import v2Dated from '../../../AXON_ARRESTANDCITATIONCHARGES_V2.sql?raw'
+import v1NoDateFilter from './sql/AXON_ARRESTANDCITATIONCHARGES_V1_NO_DATE_FILTER.sql?raw'
+import v1Dated from './sql/AXON_ARRESTANDCITATIONCHARGES_V1.sql?raw'
+import v2NoDateFilter from './sql/AXON_ARRESTANDCITATIONCHARGES_V2_NO_DATE_FILTER.sql?raw'
+import v2Dated from './sql/AXON_ARRESTANDCITATIONCHARGES_V2.sql?raw'
 
-/** Collapsible SQL blocks for AXON_ARRESTANDCITATIONCHARGES reference page (repo root is source of truth). */
+/** Collapsible SQL blocks for AXON_ARRESTANDCITATIONCHARGES reference page (source files in src/data/sql/). */
 export const ARREST_AND_CITATION_CHARGES_SQL_EXAMPLES = {
   title: 'Repository queries',
   groups: [
