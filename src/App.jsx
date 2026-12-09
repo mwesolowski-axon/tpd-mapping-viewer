@@ -19,6 +19,7 @@ import { TABLE_INFO } from './data/tableInfo'
 import { getTableInfo, tableHasInfoSidebar } from './data/tableInfoHelpers'
 import { downloadTableExport } from './utils/tableExport'
 import ReferenceTablePage from './components/ReferenceTablePage'
+import HomePage from './components/HomePage'
 import { isReferenceTable } from './data/referenceTables'
 
 function AppContent() {
@@ -27,6 +28,8 @@ function AppContent() {
   const { index: globalIndex, status: globalIndexStatus } = useGlobalSearchIndex(tables)
 
   const initialDeepLink = useRef(parseDeepLink())
+  const initialLinkApplied = useRef(false)
+  const userChoseHome = useRef(false)
 
   const [selectedTableId, setSelectedTableId] = useState(null)
   const [tableSearch, setTableSearch] = useState('')
@@ -53,15 +56,18 @@ function AppContent() {
   }, [showSnowflakeSpecific])
 
   useEffect(() => {
-    if (!selectedTableId && tables.length > 0) {
-      const { tableId } = initialDeepLink.current
-      if (tableId && tables.some((table) => table.id === tableId)) {
-        setSelectedTableId(tableId)
-        return
-      }
-      setSelectedTableId(tables[0].id)
+    if (initialLinkApplied.current || tablesStatus !== 'success') return
+    initialLinkApplied.current = true
+    if (userChoseHome.current) return
+    const { tableId } = initialDeepLink.current
+    if (tableId && tables.some((table) => table.id === tableId)) {
+      setSelectedTableId(tableId)
+      return
     }
-  }, [tables, selectedTableId])
+    if (tableId) {
+      syncDeepLinkToAddressBar(null, null)
+    }
+  }, [tables, tablesStatus])
 
   const selectedTable = useMemo(
     () => tables.find((table) => table.id === selectedTableId) ?? null,
@@ -87,21 +93,31 @@ function AppContent() {
   }, [columns, columnsStatus, selectedTableId])
 
   useEffect(() => {
-    if (!selectedTableId) return
+    if (!initialLinkApplied.current && tablesStatus !== 'error') return
+    if (!selectedTableId) {
+      if (userChoseHome.current) syncDeepLinkToAddressBar(null, null)
+      return
+    }
+    userChoseHome.current = false
     syncDeepLinkToAddressBar(selectedTableId, focusRequest?.id ?? null)
-  }, [selectedTableId, focusRequest?.id])
+  }, [selectedTableId, focusRequest?.id, tablesStatus])
 
   useEffect(() => {
     function handlePopState() {
       const { tableId, columnId } = parseDeepLink()
       if (tableId && tables.some((t) => t.id === tableId)) {
+        userChoseHome.current = false
         setSelectedTableId(tableId)
+        if (columnId) {
+          initialDeepLink.current = { tableId, columnId }
+        } else {
+          setFocusRequest(null)
+        }
+        return
       }
-      if (columnId && tableId) {
-        initialDeepLink.current = { tableId, columnId }
-      } else {
-        setFocusRequest(null)
-      }
+      userChoseHome.current = false
+      setSelectedTableId(null)
+      setFocusRequest(null)
     }
     window.addEventListener('popstate', handlePopState)
     return () => window.removeEventListener('popstate', handlePopState)
@@ -125,6 +141,7 @@ function AppContent() {
     )
   }, [columns, sortOrder, selectedTable, showSnowflakeSpecific, focusRequest?.id])
 
+  const isHome = !selectedTableId
   const isReferencePage = Boolean(selectedTable && isReferenceTable(selectedTable))
 
   const hasInfoSidebar =
@@ -180,7 +197,15 @@ function AppContent() {
   )
 
   function handleSelectTable(tableId) {
+    userChoseHome.current = false
     setSelectedTableId(tableId)
+    setFocusRequest(null)
+    setColumnSearch('')
+  }
+
+  function handleSelectHome() {
+    userChoseHome.current = true
+    setSelectedTableId(null)
     setFocusRequest(null)
     setColumnSearch('')
   }
@@ -208,18 +233,25 @@ function AppContent() {
         />
       </div>
       <div
-        className={`app-shell${isReferencePage ? ' is-reference' : ''}${hasInfoSidebar ? ' has-info-sidebar' : ''}`}
+        className={`app-shell${isHome ? ' is-home' : ''}${isReferencePage ? ' is-reference' : ''}${hasInfoSidebar ? ' has-info-sidebar' : ''}`}
       >
         <Sidebar
           tables={tables}
           tablesStatus={tablesStatus}
           selectedTableId={selectedTableId}
           onSelectTable={handleSelectTable}
+          onSelectHome={handleSelectHome}
           onLinkContextMenu={openLinkMenu}
           searchQuery={tableSearch}
           onSearchChange={setTableSearch}
         />
-        {isReferencePage ? (
+        {isHome ? (
+          <HomePage
+            tables={tables}
+            tablesStatus={tablesStatus}
+            onSelectTable={handleSelectTable}
+          />
+        ) : isReferencePage ? (
           <ReferenceTablePage table={selectedTable} />
         ) : (
           <>

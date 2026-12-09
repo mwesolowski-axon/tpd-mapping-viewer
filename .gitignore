@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Internal training material and Form 4C working queries (not for the public site)
+docs/v2-analyst-training.md
+docs/DS_F4C*.sql

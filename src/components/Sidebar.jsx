@@ -74,6 +74,7 @@ function Sidebar({
   tablesStatus,
   selectedTableId,
   onSelectTable,
+  onSelectHome,
   onLinkContextMenu,
   searchQuery,
   onSearchChange,
@@ -85,7 +86,7 @@ function Sidebar({
 
   return (
     <aside className="sidebar">
-      <div className="sidebar-header">
+      <button type="button" className="sidebar-header" onClick={onSelectHome}>
         <span className="brand-mark" aria-hidden="true">
           ❄
         </span>
@@ -93,7 +94,7 @@ function Sidebar({
           <h1 className="app-title">Mapping Explorer</h1>
           <p className="app-subtitle">Snowflake &rarr; V1 / V2 lineage</p>
         </div>
-      </div>
+      </button>
 
       <div className="sidebar-search">
         <input
@@ -106,6 +107,18 @@ function Sidebar({
       </div>
 
       <nav className="table-list" aria-label="Tables">
+        <div className="table-list-home">
+          <button
+            type="button"
+            className={`table-item table-item-home${!selectedTableId ? ' active' : ''}`}
+            onClick={onSelectHome}
+          >
+            <span className="table-icon" aria-hidden="true">
+              ⌂
+            </span>
+            <span className="table-name">Introduction</span>
+          </button>
+        </div>
         {tablesStatus === 'loading' && <p className="empty-hint">Loading tables...</p>}
         {tablesStatus === 'error' && (
           <p className="empty-hint error">Couldn&apos;t load the table list.</p>

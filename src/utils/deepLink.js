@@ -21,9 +21,11 @@ export function parseDeepLink(search = window.location.search) {
 }
 
 export function syncDeepLinkToAddressBar(tableId, columnId) {
-  if (!tableId || typeof window === 'undefined') return
-  const next = buildDeepLink({ tableId, columnId: columnId || null })
-  const current = window.location.href
+  if (typeof window === 'undefined') return
+  const next = tableId
+    ? buildDeepLink({ tableId, columnId: columnId || null })
+    : window.location.href.split('?')[0].split('#')[0]
+  const current = window.location.href.split('#')[0]
   if (current === next) return
   window.history.replaceState(null, '', next)
 }
